@@ -1,1 +1,12 @@
 # 8 Traceability and Final Checking
+
+## 8.1 Traceability sample
+
+| Need / goal | Requirement | Model / prototype | Validation / evidence |
+|---|---|---|---|
+| Facility Users need to check facility availability to find an available date and time | FR01 | UC01, AD01, S02 | The user would check the availability information by trying to make a booking and checking if that date and time is available and if not, they need to change the date and time but if its available they can proceed with the process |
+| Facility Users need to create a booking providing necessary information to be able to make a booking without the need on staff assistance | FR02 | UC01, AD01, S02, S03, S04, S05, S06, CD01 | The user would create a valid booking using a facility, date, and time and to check it just need to compare the information from the booking to the system information if it matches the booking was successfully created without any problems and recorded. |
+| System needs to prevent double booking and conflicting bookings | FR03 | UC01, AD01, S02, S04, S06 | The user would attempt to create a booking that overlaps with an existing booking and then check if the system rejects it, provides feedback, and prevents that new booking from being created. |
+| Authorised users need to view facility information to have more knowledge over the facility they are booking | FR07 | UC-D01, CD01, S01 | The user would compare the facility information that was displayed by the system against known facility details which includes location, size, and maximum capacity. |
+| Authorised users need to comply with facility specific rules to be able to create a booking | FR11 | UC01, AD01, CD01, S03, S04 | The user attempts to create a booking that does not go with the facility rules and check if the booking is rejected and feedback is provided and check if no invalid booking record is created. |
+| Authorised users need a reliable booking record and accurate feedback to be able to know whether the booking was successful or something went wrong | NFR06 | UC01, AD01, S06 | The user simulates a timeout during submitting a booking and check if there is a duplicate or incomplete record and check if the user receives feedback before they are allowed to retry again. |
